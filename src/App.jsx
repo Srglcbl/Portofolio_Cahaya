@@ -7,6 +7,8 @@ import isyarin from "./assets/isyarin.png";
 import isyarin2 from "./assets/isyarin2.png";
 import Dripper from "./assets/Dripper.jpg";
 import Kontrol from "./assets/Kontrol.jpg";
+import brinLogo from "./assets/brin-logo.png";
+import codvedaLogo from "./assets/codveda-logo.png";
 import analis from "./assets/analis.png";
 import data from "./assets/data.png";
 
@@ -154,8 +156,40 @@ export default function App() {
         </div>
       </section>
 
-      {/* RECENT PROJECTS TIMELINE */}
+      {/* INTERNSHIP EXPERIENCE */}
       <section className="experience" id="experience">
+        <div className="wrap">
+          <span className="eyebrow">Career Path</span>
+          <h2>Internship Experience</h2>
+          <div className="timeline">
+            <div className="tl-row">
+              <div className="tl-left">
+                <img src={brinLogo} alt="BRIN" className="tl-logo" />
+                <h4>BRIN</h4><span>2026</span>
+              </div>
+              <div className="tl-dot"></div>
+              <div className="tl-right">
+                <h4>Robotics Intern</h4>
+                <p>Developed a Model Predictive Control (MPC) approach for the O-Seater autonomous mobile robot at Indonesia's National Research and Innovation Agency.</p>
+              </div>
+            </div>
+            <div className="tl-row">
+              <div className="tl-left">
+                <img src={codvedaLogo} alt="Codveda" className="tl-logo tl-logo-codveda" />
+                <h4>Codveda</h4><span>2026</span>
+              </div>
+              <div className="tl-dot"></div>
+              <div className="tl-right">
+                <h4>Machine Learning Intern</h4>
+                <p>Built and evaluated machine learning models as part of a remote internship program, strengthening the data-to-model pipeline behind projects like this portfolio's.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* RECENT PROJECTS TIMELINE */}
+      <section className="experience" id="recent-projects">
         <div className="wrap">
           <span className="eyebrow">Selected Work</span>
           <h2>Recent Projects</h2>
@@ -343,7 +377,7 @@ export default function App() {
               <h5>Navigation</h5>
               <ul>
                 <li><a href="#home">Home</a></li>
-                <li><a href="#experience">Projects</a></li>
+                <li><a href="#recent-projects">Projects</a></li>
                 <li><a href="#services">Services</a></li>
                 <li><a href="#portfolio">Work</a></li>
               </ul>
